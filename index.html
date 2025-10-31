@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="animated-background-container">
+
+        <div class="center-img"></div>
+        <div class="second-center-img"></div>
+        <canvas id="canvas-background"></canvas>
+    </div>
+    <div class="canvas-container" ></div>
+    <main class="main">
+
+        <div class="coube-menu">
+            <div data-target="popup" class="popup">
+                <button class="popup-close-btn"></button>
+                <h3 class="popup-headline">В эту стоимость входит:</h3>
+                <ul class="popup-ul">
+                    <li class="popup-item">Полная вёрстка с нуля по вашему дизайну</li>
+                    <li class="popup-item">Адаптация под разные устройства</li>
+                    <li class="popup-item">Оптимизация</li>
+                    <li class="popup-item">Реализация всего задуманного функционала</li>
+                    <li class="popup-item">Поддержка</li>
+                </ul>
+            </div>
+            <!--
+             <div data-target="popup" class="popup-social">
+                <button class="popup-social-close-btn"></button>
+                
+                <ul class="popup-social-ul">
+                    <li class="popup-social-item"><a href="mail-to:argentum.konstantinium@gmail.com" class="popup-social-link"><img src="img/interface/Gmail-logo.svg" alt="" class="popup-social-img"></a></li>
+                    <li class="popup-social-item"><a href="https://vk.com/argentum_konstantinium" class="popup-social-link"><img src="img/interface/Telegram_logo.svg" alt="" class="popup-social-img"></a> </li>
+                    <li class="popup-social-item"><a href="tg://resolve?domain=argentum_konstantinium" class="popup-social-link"><img src="img/interface/VK-logo.svg" alt="" class="popup-social-img"></a></li>
+                    <li class="popup-social-item"> <a href="https://wa.me/89" class="popup-social-link"><img src="img/interface/whatsapp-icon.svg" alt="" class="popup-social-img"></a></li>
+                    <li class="popup-social-item"> <a href="" class="popup-social-link"><img src="img/interface/viber.svg" alt="" class="popup-social-img"></a></li>
+                </ul>
+            </div>-->
+            <div data-target="1" class="side menu front-side">
+                <div class="second-screen">
+                    <div class="menu-background">
+                        <video src="videos/menu_background-video.mp4" class="menu-background-video" autoplay loop
+                            muted></video>
+                    </div>
+                    <div class="menu-headline">5 in 1</div>
+                    <div class="buttons-container">
+                        <button data-target="5" class="menu-btn front-btn about-me-btn">1. Обо мне</button>
+                        <button data-target="3" class="menu-btn front-btn price-btn">2. Прайс</button>
+                        <button data-target="4" class="menu-btn front-btn projects-btn">3. Проекты</button>
+                        <button data-target="2" class="menu-btn front-btn contact-btn">4. Контакты</button>
+                        <button data-target="6" class="menu-btn front-btn another-btn">5. Разное</button>
+                    </div>
+                    <div class="console">
+                        <span>C:\Users\Admin></span><span class="menu-stroke-elem"></span><span
+                            class="animated-elem">_</span>
+                    </div>
+                </div>
+            </div>
+            <div data-target="2" class="side left-side contact-form">
+                <canvas class="contact-background" width="640" height="640"></canvas>
+                <button class="contact-form-social-btn">Я в социальных сетях</button>
+                <form action="GET" class="contact-form-content">
+                    <h2 class="contact-form-headline">Контакты</h2>
+                    <input type="text" class="contact-form-input contact-form-name" placeholder="Введите ваше имя">
+                    <input type="email" class="contact-form-input contact-form-name" placeholder="Введите ваш e-mail">
+                    <input type="text" class="contact-form-input contact-form-price" placeholder="Введите цену вашего проекта">
+                    <textarea name="message" id="" cols="30" rows="10" class="contact-form-message" placeholder="Кратко опишите ваш проект"></textarea>
+                    <button type="submit" class="contact-form-submit-btn">Отправить заявку</button>
+                </form>
+               
+            </div>
+            <div data-target="3" class="side back-side price">
+                <h2 class="price-headline">Прайс</h2>
+                <div class="price-table">
+                   
+                    <div class="price-table-stroke">
+                        <div class="table-data-name popup-btn-activate">одностраничные сайты</div>
+                        <div class="table-data-price">0000</div>
+                    </div>
+
+                    <div class="price-table-stroke">
+                        <div class="table-data-name popup-btn-activate">Многостраничные сайты</div>
+                        <div class="table-data-price">0000</div>
+                    </div>
+                    <div class="price-table-stroke">
+                        <div class="table-data-name table-data-consult">консультация</div>
+                        <div class="table-data-price">бесплатно</div>
+                    </div>
+                    <button data-target="2" class="menu-btn price-table-btn">Оформить заявку</button>
+                </div>
+                <div class="price-bottom-container">
+                    <div class="table-footer-top">
+                        <p class="table-footer-text">Я работаю <span class="table-data-name-red">без предоплаты.</span>
+                            Стоимость моих услуг зависит от сложности проекта. Для уточнения можете <button
+                                class="menu-btn price-top-btn" data-target="2">связаться со мной.</button></p>
+                    </div>
+                </div>
+                <div class="price-nav-container">
+                    <button data-target="1" class="menu-btn price-nav-btn">Меню</button>
+                    <button data-target="5" class="menu-btn price-nav-btn">Обо мне</button>
+                    <button data-target="4" class="menu-btn price-nav-btn">проекты</button>
+                    <button data-target="2" class="menu-btn price-nav-btn">контакты</button>
+                    <button data-target="6" class="menu-btn price-nav-btn">разное</button>
+                </div>
+            </div>
+            <div data-target="4" class="side right-side projects"></div>
+            <div data-target="5" class="side top-side about-me">
+                <div class="dolphins-container">
+                    <svg class="first-dolphin" version="1.0" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 1280.000000 1109.000000" preserveAspectRatio="xMidYMid meet">
+                        <radialGradient id="first-gradient">
+                            <stop class="stop first-stop--0" stop-color="#c2d0fe" offset="0"></stop>
+                            <stop class="stop first-stop--1" stop-color="#d968fe" offset="10%"></stop>
+                            <stop class="stop first-stop--2" stop-color="#fc21fe" offset="20%"></stop>
+                            <stop class="stop first-stop--3" stop-color="#a885fe" offset="30%"></stop>
+                            <stop class="stop first-stop--4" stop-color="#4c99fe" offset="40%"></stop>
+                            <stop class="stop first-stop--5" stop-color="#95affe" offset="50%"></stop>
+                            <stop class="stop first-stop--6" stop-color="#6ddcfe" offset="60%"></stop>
+                            <stop class="stop first-stop--7" stop-color="#6962fe" offset="70%"></stop>
+                            <stop class="stop first-stop--8" stop-color="#b7a0fe" offset="80%"></stop>
+                            <stop class="stop first-stop--9" stop-color="#04d2fe" offset="100%"></stop>
+
+                        </radialGradient>
+                        <metadata>
+                            Created by potrace 1.15, written by Peter Selinger 2001-2017
+                        </metadata>
+                        <g transform="translate(0.000000,1109.000000) scale(0.100000,-0.100000)" stroke="none">
+                            <path fill="#first-gradient" d="M2350 11065 c-367 -41 -580 -142 -659 -311 -31 -65 -28 -97 14 -131
+                                     41 -34 72 -50 377 -197 349 -168 486 -255 625 -397 129 -133 183 -252 183
+                                     -408 0 -143 -47 -271 -144 -390 -180 -224 -369 -528 -501 -806 -136 -284 -670
+                                     -1587 -804 -1958 -302 -838 -433 -1465 -448 -2139 -5 -246 4 -496 25 -660 11
+                                     -80 -3 -343 -23 -428 -24 -107 -92 -241 -170 -335 -36 -44 -93 -114 -127 -155
+                                     -204 -250 -354 -572 -442 -951 -57 -247 -84 -435 -136 -939 -42 -409 -69 -608
+                                     -104 -775 -8 -38 -13 -71 -11 -73 1 -2 83 111 181 250 322 458 405 559 675
+                                     823 286 280 449 405 669 516 327 164 624 158 995 -21 66 -31 237 -128 380
+                                     -214 249 -151 421 -244 431 -233 8 8 -27 159 -63 267 -72 219 -223 483 -408
+                                     715 -43 55 -179 200 -301 322 -293 294 -355 376 -415 554 -56 168 -61 334 -19
+                                     599 19 114 32 158 102 333 276 698 640 1259 1143 1762 454 455 958 810 1650
+                                     1159 284 144 828 386 867 386 8 0 7 -40 -13 -380 -31 -536 -140 -831 -417
+                                     -1131 l-61 -66 112 -6 c137 -6 390 8 512 29 313 53 591 179 829 373 92 75 237
+                                     228 318 333 155 204 318 505 502 928 46 107 96 220 109 251 l25 56 159 6 c333
+                                     14 807 -20 1138 -83 263 -50 371 -82 708 -211 1125 -431 1905 -670 2397 -735
+                                     148 -19 372 -15 435 8 l40 15 -105 33 c-377 116 -593 231 -867 462 -167 140
+                                     -271 177 -572 203 -204 17 -300 34 -404 72 -81 29 -179 81 -222 119 l-30 26
+                                     30 -20 c56 -37 170 -90 235 -110 100 -30 186 -41 421 -52 315 -15 396 -40 576
+                                     -179 211 -163 406 -264 678 -351 140 -44 344 -93 362 -86 27 11 12 104 -31
+                                     191 -102 207 -453 474 -771 589 -16 6 -9 13 44 37 98 44 145 88 187 174 33 67
+                                     38 85 42 173 8 174 -48 378 -173 629 -135 272 -259 440 -473 641 -950 894
+                                     -1958 1442 -3132 1702 -812 180 -1768 198 -2640 48 -221 -38 -687 -24 -1380
+                                     42 -226 21 -319 30 -420 40 -398 38 -514 48 -782 65 -278 18 -748 18 -908 0z" />
+                        </g>
+                    </svg>
+                    <svg class="second-dolphin" version="1.0" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 1280.000000 1109.000000" preserveAspectRatio="xMidYMid meet">
+                        <radialGradient id="first-gradient">
+                            <stop class="stop first-stop--0" stop-color="#c2d0fe" offset="0"></stop>
+                            <stop class="stop first-stop--1" stop-color="#d968fe" offset="10%"></stop>
+                            <stop class="stop first-stop--2" stop-color="#fc21fe" offset="20%"></stop>
+                            <stop class="stop first-stop--3" stop-color="#a885fe" offset="30%"></stop>
+                            <stop class="stop first-stop--4" stop-color="#4c99fe" offset="40%"></stop>
+                            <stop class="stop first-stop--5" stop-color="#95affe" offset="50%"></stop>
+                            <stop class="stop first-stop--6" stop-color="#6ddcfe" offset="60%"></stop>
+                            <stop class="stop first-stop--7" stop-color="#6962fe" offset="70%"></stop>
+                            <stop class="stop first-stop--8" stop-color="#b7a0fe" offset="80%"></stop>
+                            <stop class="stop first-stop--9" stop-color="#04d2fe" offset="100%"></stop>
+
+                        </radialGradient>
+                        <metadata>
+                            Created by potrace 1.15, written by Peter Selinger 2001-2017
+                        </metadata>
+                        <g transform="translate(0.000000,1109.000000) scale(0.100000,-0.100000)" stroke="none">
+                            <path d="M2350 11065 c-367 -41 -580 -142 -659 -311 -31 -65 -28 -97 14 -131
+                                     41 -34 72 -50 377 -197 349 -168 486 -255 625 -397 129 -133 183 -252 183
+                                     -408 0 -143 -47 -271 -144 -390 -180 -224 -369 -528 -501 -806 -136 -284 -670
+                                     -1587 -804 -1958 -302 -838 -433 -1465 -448 -2139 -5 -246 4 -496 25 -660 11
+                                     -80 -3 -343 -23 -428 -24 -107 -92 -241 -170 -335 -36 -44 -93 -114 -127 -155
+                                     -204 -250 -354 -572 -442 -951 -57 -247 -84 -435 -136 -939 -42 -409 -69 -608
+                                     -104 -775 -8 -38 -13 -71 -11 -73 1 -2 83 111 181 250 322 458 405 559 675
+                                     823 286 280 449 405 669 516 327 164 624 158 995 -21 66 -31 237 -128 380
+                                     -214 249 -151 421 -244 431 -233 8 8 -27 159 -63 267 -72 219 -223 483 -408
+                                     715 -43 55 -179 200 -301 322 -293 294 -355 376 -415 554 -56 168 -61 334 -19
+                                     599 19 114 32 158 102 333 276 698 640 1259 1143 1762 454 455 958 810 1650
+                                     1159 284 144 828 386 867 386 8 0 7 -40 -13 -380 -31 -536 -140 -831 -417
+                                     -1131 l-61 -66 112 -6 c137 -6 390 8 512 29 313 53 591 179 829 373 92 75 237
+                                     228 318 333 155 204 318 505 502 928 46 107 96 220 109 251 l25 56 159 6 c333
+                                     14 807 -20 1138 -83 263 -50 371 -82 708 -211 1125 -431 1905 -670 2397 -735
+                                     148 -19 372 -15 435 8 l40 15 -105 33 c-377 116 -593 231 -867 462 -167 140
+                                     -271 177 -572 203 -204 17 -300 34 -404 72 -81 29 -179 81 -222 119 l-30 26
+                                     30 -20 c56 -37 170 -90 235 -110 100 -30 186 -41 421 -52 315 -15 396 -40 576
+                                     -179 211 -163 406 -264 678 -351 140 -44 344 -93 362 -86 27 11 12 104 -31
+                                     191 -102 207 -453 474 -771 589 -16 6 -9 13 44 37 98 44 145 88 187 174 33 67
+                                     38 85 42 173 8 174 -48 378 -173 629 -135 272 -259 440 -473 641 -950 894
+                                     -1958 1442 -3132 1702 -812 180 -1768 198 -2640 48 -221 -38 -687 -24 -1380
+                                     42 -226 21 -319 30 -420 40 -398 38 -514 48 -782 65 -278 18 -748 18 -908 0z" />
+                        </g>
+                    </svg>
+                </div>
+                <div class="about-me-text-content">
+                    <h2 class="about-me-headline">Обо мне</h2>
+                    <div class="about-me-text-container">
+                        <p class="about-me-text">
+                            Я начинающий web-разработчик. Занимаюсь фрилансом и могу разрабатывать достаточно
+                            необычные дизайны для ваших сайтов <button data-target="2" class="menu-btn top-btn">по
+                                низким ценам</button>, применяя разные технологии, которые выгодно выделят
+                            проект на фоне всех остальных.
+                        </p>
+                        <div class="webpunk-pictures">
+                            <p class="webpunk-picture-text top">Какие низкие цены!</p>
+                            <img src="img/interface/webpank-female-1.png" alt="" class="webpunk-female right">
+                        </div>
+                    </div>
+                    <div class="technology-steck-container">
+                        <div class="technology-steck">
+                            <h3 class="technology-steck-headline">Я работаю с:</h3>
+                            <ul class="about-me-steck-ul">
+                                <li class="about-me-steck-ul-item">SCSS/SASS, pug</li>
+                                <li class="about-me-steck-ul-item">Webpack, gulp</li>
+                                <li class="about-me-steck-ul-item">JavaScript, Three.js, JQuery</li>
+                                <li class="about-me-steck-ul-item">Bootstrap 4</li>
+                                <li class="about-me-steck-ul-item">БЭМ</li>
+                            </ul>
+                        </div>
+                        <div class="aristotl">
+                            <img src="img/interface/aristotle.png" alt="" class="aristotl-img">
+                            <p class="aristotle-text">Пст... Сайт нужен?</p>
+                        </div>
+                    </div>
+                    <div class="about-me-text-container right-align">
+                        <div class="webpunk-pictures left-align">
+                            <p class="webpunk-picture-text bottom-text">А какие сайты!</p>
+                            <img src="img/interface/webpunk-female-2.png" alt="" class="webpunk-female left">
+                        </div>
+                        <p class="about-me-text">
+                            Доверяя работу мне, вы можете рассчитывать на то, что она будет выполнена в срок,
+                            качественно и
+                            надёжно.
+                            Я делаю <button data-target="4" class="menu-btn top-btn">проекты</button> максимально
+                            кросс-браузерными и адаптивными, чтобы проблем с их
+                            отоборжанием не было ни на каких устройствах.
+                        </p>
+                    </div>
+                </div>
+                <div class="about-me-navigation">
+                    <button data-target="1" class="menu-btn about-me-nav-btn">Меню</button>
+                    <button data-target="3" class="menu-btn about-me-nav-btn">Прайс</button>
+                    <button data-target="4" class="menu-btn about-me-nav-btn">Проекты</button>
+                    <button data-target="2" class="menu-btn about-me-nav-btn">Контакты</button>
+                    <button data-target="6" class="menu-btn about-me-nav-btn">Разное</button>
+                </div>
+
+            </div>
+            <div data-target="6" class="side bottom-side another"></div>
+        </div>
+    </main>
+    <div class="mini-map">
+        <div class="top-mini-map-buttons">
+            <div class="mini-map-desc">
+                <img class="mini-map-icon" src="img/interface/map-icon.png" alt="">
+                <span class="mini-map-text">Мини-карта</span>
+            </div>
+            <div class="top-mini-map-buttons-container">
+                <button class="top-mini-map-button roll-up-btn"></button>
+                <button class="top-mini-map-button full-screen-btn"></button>
+                <button class="top-mini-map-button close-btn"></button>
+            </div>
+        </div>
+        <div class="mini-map-decorations">
+            <span class="mini-map-decoration">File</span>
+            <span class="mini-map-decoration">Help</span>
+        </div>
+        <div class="main-mini-map-buttons">
+            <button data-target="5" class="mini-map-button bottom-border-none">обо мне</button>
+            <div class="mini-map-middle-container">
+                <button data-target="2" class="mini-map-button right-border-none">Контакты</button>
+                <button data-target="1" class="mini-map-button middle-btn border-none active-side">меню</button>
+                <button data-target="4" class="mini-map-button left-border-none">Проекты</button>
+            </div>
+            <button data-target="3" class="mini-map-button top-border-none bottom-border-none">Прайс</button>
+            <button data-target="6" class="mini-map-button top-border-none">Разное</button>
+        </div>
+    </div>
+    <script src='https://unpkg.com/three@0.118.3/build/three.min.js'></script>
+    <script src='https://unpkg.com/three@0.118.3/examples/js/loaders/OBJLoader.js'></script>
+    <script src='https://unpkg.com/three@0.118.3/examples/js/renderers/CSS3DRenderer.js'></script>
+    <script src='https://unpkg.com/animejs@2.2.0/anime.min.js'></script>
+    <script src="https://unpkg.com/three@0.118.3/examples/js/loaders/MTLLoader.js"></script>
+    <script src="script.js"></script>
+    <script src="wolf-head.js"></script>
+</body>
+
+</html>
